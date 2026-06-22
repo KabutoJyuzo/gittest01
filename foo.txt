@@ -6,3 +6,5 @@ E
 F
 f-1
 claude-20260622-01
+openai-02
+claude-02
